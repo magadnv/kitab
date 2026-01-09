@@ -127,6 +127,19 @@ a:hover {
   color: white;
 }
 
+.home-title .line,
+.home-link {
+  opacity: 0;
+}
+
+.home-title .line {
+  transform: translateY(10px);
+}
+
+.home-link {
+  transform: translateY(6px);
+}
+
 /* Subtle motion */
 @keyframes fadeIn {
   to {

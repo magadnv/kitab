@@ -1,0 +1,14 @@
+{
+  "sura": 114,
+  "vers": 1,
+  "roots": [
+    {
+      "id": "ktb",
+      "consonants": {
+        "latin": ["K", "T", "B"],
+        "arabic": ["ك", "ت", "ب"]
+      },
+      "meaning": "schreiben · buch · schrift"
+    }
+  ]
+}
