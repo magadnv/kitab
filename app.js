@@ -45,6 +45,8 @@ function renderHome() {
 
 function renderRoot() {
   const r = state.data.roots[state.rootIndex];
+  const current = state.rootIndex + 1;
+  const total = state.data.roots.length;  
 
   const pairs = r.consonants.arabic.map((ar, i) => {
     const lat = r.consonants.latin[i];
@@ -60,6 +62,10 @@ function renderRoot() {
     <div class="view-root ${state.alignMode === 'rtl' ? 'is-rtl' : ''}">
 
       <div class="meta">
+        <span class="meta-type">Wortwurzel</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-progress">${current}/${total}</span>
+        <span class="meta-sep">·</span>
         <span>Sure ${state.data.sura}</span>
         <span>Vers ${state.data.vers}</span>
       </div>

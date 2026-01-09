@@ -168,3 +168,15 @@
 .view-root.is-rtl .pairs {
   flex-direction: row-reverse;
 }
+
+.meta-type {
+  opacity: 0.5;
+}
+
+.meta-sep {
+  opacity: 0.3;
+}
+
+.meta-progress {
+  opacity: 0.55;
+}

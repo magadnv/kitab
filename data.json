@@ -1,14 +1,43 @@
 {
   "sura": 114,
   "vers": 1,
+  "text_arabic": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
   "roots": [
     {
-      "id": "ktb",
+      "id": "qwl",
+      "word": "قُلْ",
       "consonants": {
-        "latin": ["K", "T", "B"],
-        "arabic": ["ك", "ت", "ب"]
+        "arabic": ["ق", "و", "ل"],
+        "latin": ["Q", "W", "L"]
       },
-      "meaning": "schreiben · buch · schrift"
+      "meaning": "sagen · sprechen"
+    },
+    {
+      "id": "ʿwd",
+      "word": "أَعُوذُ",
+      "consonants": {
+        "arabic": ["ع", "و", "ذ"],
+        "latin": ["ʿ", "W", "DH"]
+      },
+      "meaning": "schutz suchen · zuflucht"
+    },
+    {
+      "id": "rbb",
+      "word": "رَبِّ",
+      "consonants": {
+        "arabic": ["ر", "ب", "ب"],
+        "latin": ["R", "B", "B"]
+      },
+      "meaning": "herr · erzieher · versorger"
+    },
+    {
+      "id": "ʾns",
+      "word": "النَّاسِ",
+      "consonants": {
+        "arabic": ["أ", "ن", "س"],
+        "latin": ["ʾ", "N", "S"]
+      },
+      "meaning": "mensch · menschheit"
     }
   ]
 }
