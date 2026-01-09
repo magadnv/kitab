@@ -1,0 +1,147 @@
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/satoshi/Satoshi-Light.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/satoshi/Satoshi-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/satoshi/Satoshi-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/satoshi/Satoshi-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Boska";
+  src: url("/fonts/boska/Boska-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Boska";
+  src: url("/fonts/boska/Boska-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Boska";
+  src: url("/fonts/boska/Boska-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Boska_Italic";
+  src: url("/fonts/boska/Boska-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Boska_Medium_Italic";
+  src: url("/fonts/boska/Boska-MediumItalic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base */
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #f2f1ed;
+  color: #11120D;
+  font-family: "Satoshi", system-ui, -apple-system, sans-serif;
+}
+
+/* Stage */
+.stage {
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  display: flex;
+  align-items: center;
+  display: flex;
+
+}
+
+/* Message */
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.2rem);
+  font-weight: 200;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  max-width: 14ch;
+  margin-right: 4ch;
+}
+
+.italic {
+  font-family: "Boska_Medium_Italic", system-ui, -apple-system, sans-serif;
+  cursor: pointer;
+}
+
+a {
+  box-shadow: inset 0 0 0 0 #11120D;
+  color: #11120D;
+  margin: 0 -.25rem;
+  padding: 0 .25rem;
+  transition: color .8s ease-in-out, box-shadow .8s ease-in-out;
+  text-decoration: none;
+}
+
+a:hover {
+  box-shadow: inset 300px 0 0 0 #11120D;
+  color: white;
+}
+
+/* Subtle motion */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Larger screens */
+@media (min-width: 768px) {
+  .stage {
+    padding: 6rem;
+  }
+
+  h1 {
+    font-size: clamp(3rem, 4vw, 4rem);
+  }
+}
